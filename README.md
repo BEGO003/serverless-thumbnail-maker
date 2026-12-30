@@ -1,2 +1,2 @@
 # serverless-thumbnail-maker
-NTI PROJ wiz Terraform
+NTI PROJ with Terraform
