@@ -1,6 +1,6 @@
 data "archive_file" "code" {
   type        = "zip"
-  source_file = "lambda_function.py"
+  source_file = "src/lambda_function.py"
   output_path = "function.zip"
 }
 
