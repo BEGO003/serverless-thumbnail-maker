@@ -1,7 +1,7 @@
 source_bucket  = "thumbnail-0b3ae984-source"
 thumbs_bucket  = "thumbnail-0b3ae984-thumbs"
 sns_topic_name = "thumbnail-0b3ae984"
-email          = "you@example.com"
+//email          = "you@example.com"
 lambda_name    = "thumbnail-0b3ae984"
 layer_name     = "thumbnail-0b3ae984-pillow"
 role_arn       = "arn:aws:iam::151025370008:role/myBasicLambdaRole"
